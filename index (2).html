@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="theme-color" content="#0D0C0B">
+<title>FORJA VN — Cuchillos Artesanales Premium | Tierra del Fuego, Argentina</title>
+<meta name="description" content="Cuchillos artesanales premium forjados en Tierra del Fuego. Personalizados, de colección, regalo empresarial y uso profesional. Alta gama desde el fin del mundo.">
+<meta property="og:title" content="FORJA VN — Cuchillos Premium del Fin del Mundo">
+<meta property="og:description" content="Cada filo cuenta una historia. Cuchillos artesanales de colección forjados en Tierra del Fuego, Argentina.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<!-- Fallback si Google Fonts no carga (offline / GH Pages sin CDN) -->
+<style>
+  @font-face{font-family:'Bebas Neue';font-style:normal;font-weight:400;font-display:swap;src:local('BebasNeue-Regular'),local('Bebas Neue Regular')}
+  @font-face{font-family:'Crimson Pro';font-style:normal;font-weight:400;font-display:swap;src:local('CrimsonPro-Regular'),local('Crimson Pro Regular')}
+  @font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:local('DMSans-Regular'),local('DM Sans Regular')}
+</style>
+
+<!-- Constantes de la marca — cambiar acá si cambian links -->
+<script>
+const LINKS = {
+  wa: 'https://wa.me/5492964524899',
+  catalogo: 'https://fueg-link-forge.lovable.app/catalogo/forjavn',
+  ig: 'https://www.instagram.com/forja_vn',
+  fb: 'https://www.facebook.com/share/18ijyrUXcC/',
+  yt: 'https://www.youtube.com/@forjavn',   /* canal YouTube real */
+  maps: 'https://maps.google.com/?q=Rio+Grande,+Tierra+del+Fuego,+Argentina'
+};
+</script>
+
+<style>
+/* ── RESET & VARIABLES ─────────────────────────── */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --naranja:#D85A30;
+  --naranja-claro:#F0997B;
+  --negro:#0D0C0B;
+  --gris:#1A1917;
+  --gris-med:#201F1D;
+  --gris-borde:#2A2925;
+  --blanco:#F5F0E8;
+  --crema:#C8B89A;
+  --oro:#B8952A;
+  --oro-claro:#D4AF50;
+  --fb:#1877F2;
+  --yt:#FF0000;
+  --wa:#25D366;
+  --ig1:#f09433;--ig2:#dc2743;
+}
+html{scroll-behavior:smooth}
+body{background:var(--negro);color:var(--blanco);font-family:'DM Sans',system-ui,-apple-system,sans-serif;overflow-x:hidden}
+
+/* NOISE */
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:0.03;pointer-events:none;z-index:900}
+
+/* ── NAV ──────────────────────────────────────── */
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 60px;border-bottom:1px solid var(--gris-borde);position:sticky;top:0;z-index:500;background:rgba(13,12,11,0.97);backdrop-filter:blur(12px)}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:4px;color:var(--blanco);text-decoration:none;display:flex;align-items:center;gap:12px}
+.logo-mark{width:26px;height:26px;background:var(--naranja);clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);flex-shrink:0}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{color:var(--crema);text-decoration:none;font-size:0.76rem;text-transform:uppercase;letter-spacing:2px;transition:color .3s;position:relative}
+.nav-links a:not(.nav-cta):not(.nav-catalogo)::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--naranja);transition:width .3s}
+.nav-links a:not(.nav-cta):not(.nav-catalogo):hover{color:var(--blanco)}
+.nav-links a:not(.nav-cta):not(.nav-catalogo):hover::after{width:100%}
+.nav-catalogo{border:1px solid var(--oro);color:var(--oro)!important;padding:9px 18px;transition:background .3s,color .3s!important}
+.nav-catalogo:hover{background:var(--oro);color:var(--negro)!important}
+.nav-cta{background:var(--naranja);color:var(--negro)!important;padding:10px 20px;font-weight:700;transition:background .3s!important}
+.nav-cta:hover{background:var(--naranja-claro)!important}
+
+/* HAMBURGER */
+.nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+.nav-hamburger span{display:block;width:24px;height:2px;background:var(--blanco)}
+.mobile-menu{display:none;position:fixed;inset:0;background:var(--negro);z-index:600;flex-direction:column;justify-content:center;align-items:center;gap:26px;padding:40px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:3px;color:var(--blanco);text-decoration:none;transition:color .3s}
+.mobile-menu a:hover{color:var(--naranja)}
+.mobile-close{position:absolute;top:24px;right:24px;font-size:2rem;cursor:pointer;color:var(--crema);background:none;border:none}
+.mobile-socials{display:flex;gap:14px;margin-top:16px;padding-top:20px;border-top:1px solid var(--gris-borde)}
+.mobile-socials a{font-family:'Bebas Neue',sans-serif;font-size:.9rem;letter-spacing:2px;color:var(--crema);text-decoration:none;padding:8px 12px;border:1px solid var(--gris-borde);transition:border-color .3s,color .3s}
+.mobile-socials a:hover,.mobile-socials a:first-child{border-color:var(--oro);color:var(--oro)}
+
+/* ── HERO ─────────────────────────────────────── */
+.hero{min-height:95vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 60px 80px;border-bottom:1px solid var(--gris-borde);position:relative;overflow:hidden}
+/* Imagen de fondo hero: paisaje de cuchillo/acero forjado */
+.hero-bg-img{position:absolute;inset:0;background-color:#0D0C0B;background-image:url('https://images.unsplash.com/photo-1585327090854-e02375c9e9dc?w=1800&q=90&auto=format&fit=crop');background-position:center;background-size:cover;background-repeat:no-repeat;filter:brightness(0.2) saturate(0.6)}
+.hero-bg-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(13,12,11,1) 0%,rgba(13,12,11,.45) 50%,rgba(13,12,11,.1) 100%)}
+.hero-line-v{position:absolute;right:30%;top:0;width:1px;height:100%;background:linear-gradient(to bottom,transparent,var(--gris-borde) 30%,var(--gris-borde) 70%,transparent);opacity:.22}
+.hero-coords{position:absolute;top:40px;right:60px;font-family:'Bebas Neue',sans-serif;font-size:.7rem;letter-spacing:3px;color:var(--crema);opacity:.28;writing-mode:vertical-rl}
+/* Pastillas laterales */
+.hero-socials{position:absolute;top:50%;right:0;transform:translateY(-50%);display:flex;flex-direction:column;opacity:0;animation:fadeInPills 1s 1.3s forwards;z-index:3}
+@keyframes fadeInPills{to{opacity:1}}
+.hero-social-pill{display:flex;align-items:center;gap:8px;padding:10px 16px;background:rgba(22,20,18,.9);border:1px solid var(--gris-borde);border-right:none;text-decoration:none;font-family:'Bebas Neue',sans-serif;font-size:.8rem;letter-spacing:2px;color:var(--crema);transition:background .3s,color .3s;backdrop-filter:blur(8px)}
+.hero-social-pill:hover{color:var(--blanco);background:rgba(40,36,32,.97)}
+.pill-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.pill-ig .pill-dot{background:linear-gradient(45deg,var(--ig1),var(--ig2))}
+.pill-fb .pill-dot{background:var(--fb)}
+.pill-yt .pill-dot{background:var(--yt)}
+.pill-wa .pill-dot{background:var(--wa)}
+/* Eyebrow */
+.hero-eyebrow{font-size:.72rem;letter-spacing:5px;text-transform:uppercase;color:var(--oro);margin-bottom:18px;display:flex;align-items:center;gap:14px;position:relative;z-index:2}
+.hero-eyebrow::before{content:'';display:block;width:40px;height:1px;background:var(--oro)}
+/* H1 */
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(4.5rem,12vw,14rem);line-height:.85;text-transform:uppercase;margin-bottom:30px;position:relative;z-index:2}
+.hero h1 .hline{display:block;overflow:hidden}
+.hero h1 .word{display:inline-block;transform:translateY(110%);animation:slideUp .9s cubic-bezier(0.16,1,0.3,1) forwards}
+.hero h1 .hline:nth-child(1) .word{animation-delay:.05s}
+.hero h1 .hline:nth-child(2) .word{animation-delay:.22s;color:var(--naranja)}
+.hero-bottom{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:24px;position:relative;z-index:2}
+.hero-desc{font-family:'Crimson Pro',serif;font-size:1.22rem;max-width:460px;color:var(--crema);line-height:1.65;font-style:italic}
+.cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.scroll-hint{position:absolute;bottom:26px;left:60px;font-size:.68rem;letter-spacing:3px;color:var(--crema);text-transform:uppercase;opacity:0;animation:fadeIn 1s 1.7s forwards;z-index:2}
+@keyframes slideUp{to{transform:translateY(0)}}
+@keyframes fadeIn{to{opacity:.38}}
+
+/* ── BOTONES ──────────────────────────────────── */
+.btn-primary{background:var(--naranja);color:var(--negro);padding:15px 28px;text-decoration:none;font-weight:700;font-size:.76rem;letter-spacing:2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:9px;transition:background .3s,transform .2s;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}
+.btn-primary:hover{background:var(--naranja-claro);transform:translateY(-2px)}
+.btn-gold{background:var(--oro);color:var(--negro);padding:15px 28px;text-decoration:none;font-weight:700;font-size:.76rem;letter-spacing:2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:9px;transition:background .3s,transform .2s;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}
+.btn-gold:hover{background:var(--oro-claro);transform:translateY(-2px)}
+.btn-secondary{border:1px solid var(--gris-borde);color:var(--crema);padding:15px 28px;text-decoration:none;font-size:.76rem;letter-spacing:2px;text-transform:uppercase;transition:border-color .3s,color .3s;display:inline-flex;align-items:center;gap:8px}
+.btn-secondary:hover{border-color:var(--naranja);color:var(--naranja)}
+.btn-yt{background:var(--yt);color:#fff;padding:14px 26px;text-decoration:none;font-weight:700;font-size:.76rem;letter-spacing:2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:9px;transition:opacity .3s,transform .2s}
+.btn-yt:hover{opacity:.84;transform:translateY(-2px)}
+.btn-catalogo{background:var(--oro);color:var(--negro);padding:15px 28px;text-decoration:none;font-weight:700;font-size:.76rem;letter-spacing:2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:9px;border:2px solid var(--oro);transition:background .3s,color .3s,transform .2s}
+.btn-catalogo:hover{background:transparent;color:var(--oro);transform:translateY(-2px)}
+
+/* ── MARQUEE ──────────────────────────────────── */
+.marquee-wrap{padding:13px 0;overflow:hidden;background:var(--gris);border-bottom:1px solid var(--gris-borde)}
+.marquee-track{display:flex;width:max-content;animation:marquee 30s linear infinite}
+.marquee-item{font-family:'Bebas Neue',sans-serif;font-size:.95rem;letter-spacing:3px;padding:0 40px;color:var(--crema);display:flex;align-items:center;gap:40px;white-space:nowrap}
+.marquee-dot{width:5px;height:5px;background:var(--naranja);border-radius:50%;flex-shrink:0}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── STATS ────────────────────────────────────── */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--gris-borde)}
+.stat-item{padding:55px 40px;border-right:1px solid var(--gris-borde);position:relative;overflow:hidden}
+.stat-item:last-child{border-right:none}
+.stat-item::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--oro);transition:height .5s}
+.stat-item:hover::before{height:100%}
+.stat-num{font-family:'Bebas Neue',sans-serif;font-size:4rem;color:var(--blanco);line-height:1;display:block}
+.stat-unit{color:var(--naranja);font-size:2rem}
+.stat-label{font-size:.75rem;color:var(--crema);letter-spacing:2px;text-transform:uppercase;margin-top:10px;display:block}
+
+/* ── EYEBROW universal ────────────────────────── */
+.section-eyebrow{font-size:.7rem;letter-spacing:4px;text-transform:uppercase;color:var(--naranja);margin-bottom:26px;display:flex;align-items:center;gap:14px}
+.section-eyebrow::before{content:'';display:block;width:28px;height:1px;background:var(--naranja)}
+.section-eyebrow.gold{color:var(--oro)}
+.section-eyebrow.gold::before{background:var(--oro)}
+
+/* ── CATÁLOGO BANNER ──────────────────────────── */
+.catalogo-banner{background:var(--gris-med);border-bottom:1px solid var(--gris-borde);display:flex;justify-content:space-between;align-items:center;padding:36px 60px;gap:20px;flex-wrap:wrap}
+.catalogo-banner-text h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.4rem,2.5vw,2rem);letter-spacing:1px;color:var(--blanco);margin-bottom:6px}
+.catalogo-banner-text p{font-family:'Crimson Pro',serif;font-size:1rem;color:var(--crema);font-style:italic}
+.catalogo-banner-btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* ── ABOUT / ORIGEN ───────────────────────────── */
+.about{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--gris-borde)}
+.about-text{padding:90px 60px;border-right:1px solid var(--gris-borde)}
+.about-text h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,3.5vw,4rem);line-height:1;margin-bottom:28px}
+.about-text p{font-family:'Crimson Pro',serif;font-size:1.1rem;color:var(--crema);line-height:1.82;margin-bottom:18px}
+/* Imagen Ushuaia: div con imagen inline — no depende de Unsplash params que fallen */
+.about-visual{position:relative;overflow:hidden;min-height:520px;background:#1a1917}
+.about-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(30%) brightness(.88);transition:filter .8s}
+.about-visual:hover img{filter:grayscale(0%) brightness(1)}
+.about-badge{position:absolute;bottom:36px;left:36px;background:rgba(13,12,11,.93);border:1px solid var(--oro);padding:18px 24px;backdrop-filter:blur(10px);z-index:2}
+.about-badge span{display:block;font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--oro)}
+.about-badge small{font-size:.7rem;letter-spacing:2px;color:var(--crema);text-transform:uppercase}
+
+/* ── CUCHILLOS ────────────────────────────────── */
+.knives-section{border-bottom:1px solid var(--gris-borde)}
+.knives-header{padding:80px 60px 50px;display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--gris-borde);gap:20px}
+.knives-header h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,4.5vw,5rem);line-height:.95}
+.knives-header-right{text-align:right;max-width:320px}
+.knives-header-right p{font-family:'Crimson Pro',serif;font-style:italic;color:var(--crema);font-size:1rem;line-height:1.65;margin-bottom:16px}
+.knives-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.knife-card{border-right:1px solid var(--gris-borde);border-bottom:1px solid var(--gris-borde);overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
+.knife-card:nth-child(3n){border-right:none}
+.knife-card-img{aspect-ratio:3/4;overflow:hidden;position:relative;background:var(--gris)}
+.knife-card-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(25%);transition:filter .7s,scale .7s;scale:1.03}
+.knife-card:hover .knife-card-img img{filter:grayscale(0%);scale:1}
+.knife-card-body{padding:30px 34px 34px;flex:1;display:flex;flex-direction:column}
+.knife-badge{display:inline-block;font-size:.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--oro);border:1px solid var(--oro);padding:4px 10px;margin-bottom:14px}
+.knife-name{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:1px;margin-bottom:10px;display:block;line-height:1}
+.knife-desc{font-family:'Crimson Pro',serif;font-size:.96rem;color:var(--crema);line-height:1.65;margin-bottom:20px;flex:1}
+.knife-cta{display:inline-flex;align-items:center;gap:8px;font-size:.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--naranja);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .3s;margin-top:auto}
+.knife-card:hover .knife-cta{border-color:var(--naranja)}
+/* FEATURED */
+.knife-featured{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--gris-borde)}
+.knife-featured-img{position:relative;overflow:hidden;min-height:480px;background:var(--gris)}
+.knife-featured-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(15%);transition:filter .8s}
+.knife-featured:hover .knife-featured-img img{filter:grayscale(0%)}
+.knife-featured-text{padding:70px 60px;border-left:1px solid var(--gris-borde);display:flex;flex-direction:column;justify-content:center}
+.knife-featured-text h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,4vw,4.5rem);line-height:.95;margin-bottom:20px}
+.knife-featured-text p{font-family:'Crimson Pro',serif;font-size:1.1rem;color:var(--crema);line-height:1.78;margin-bottom:28px}
+.knife-specs{display:flex;flex-direction:column;margin-bottom:30px;border-top:1px solid var(--gris-borde)}
+.knife-spec-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--gris-borde)}
+.knife-spec-label{font-size:.67rem;letter-spacing:2px;text-transform:uppercase;color:var(--crema);opacity:.5}
+.knife-spec-val{font-family:'Bebas Neue',sans-serif;font-size:.95rem;letter-spacing:1px;color:var(--blanco)}
+
+/* ── PORTAFOLIO ───────────────────────────────── */
+.portfolio-section{border-bottom:1px solid var(--gris-borde)}
+.section-header{padding:80px 60px 0;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
+.section-header h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,3.5vw,4rem);line-height:1}
+.section-header-link{color:var(--crema);font-size:.73rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--gris-borde);padding-bottom:3px;transition:color .3s,border-color .3s}
+.section-header-link:hover{color:var(--naranja);border-color:var(--naranja)}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);margin-top:50px;border-top:1px solid var(--gris-borde)}
+.portfolio-item{border-right:1px solid var(--gris-borde);border-bottom:1px solid var(--gris-borde);aspect-ratio:16/9;overflow:hidden;position:relative;background:var(--gris)}
+.portfolio-item:nth-child(2n){border-right:none}
+.portfolio-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(100%);transition:filter .7s,scale .7s;scale:1.02}
+.portfolio-item:hover img{filter:grayscale(0%);scale:1}
+.portfolio-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(13,12,11,.9) 0%,transparent 55%);opacity:0;transition:opacity .45s;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;z-index:2}
+.portfolio-item:hover .portfolio-overlay{opacity:1}
+.portfolio-overlay h3{font-family:'Bebas Neue',sans-serif;font-size:1.55rem;letter-spacing:1px}
+.portfolio-overlay span{font-size:.67rem;letter-spacing:3px;color:var(--naranja);text-transform:uppercase}
+.portfolio-cta{padding:40px 60px;border-top:1px solid var(--gris-borde);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.portfolio-cta p{font-family:'Crimson Pro',serif;font-style:italic;color:var(--crema);font-size:1rem}
+.portfolio-cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+
+/* ── YOUTUBE SHOWCASE ─────────────────────────── */
+.yt-showcase{border-bottom:1px solid var(--gris-borde);display:grid;grid-template-columns:1fr 1fr}
+.yt-text{padding:80px 60px;border-right:1px solid var(--gris-borde);display:flex;flex-direction:column;justify-content:center}
+.yt-text h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,4.5vw,5rem);line-height:.92;margin-bottom:20px}
+.yt-text h2 em{font-style:normal;color:var(--yt)}
+.yt-text p{font-family:'Crimson Pro',serif;font-size:1.1rem;color:var(--crema);line-height:1.78;margin-bottom:30px}
+.yt-metrics{display:flex;gap:28px;margin-bottom:32px;padding-bottom:28px;border-bottom:1px solid var(--gris-borde)}
+.yt-metric strong{display:block;font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--blanco);line-height:1}
+.yt-metric span{font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--crema);opacity:.55}
+.yt-visual{position:relative;overflow:hidden;min-height:440px;background:#0D0C0B;cursor:pointer}
+.yt-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(30%) brightness(.75);transition:filter .5s,scale .5s;scale:1.02}
+.yt-visual:hover img{filter:grayscale(0%) brightness(.85);scale:1}
+.yt-play-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2}
+.yt-play-btn{width:76px;height:76px;background:var(--yt);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:16px;transition:transform .3s,background .3s;text-decoration:none}
+.yt-play-btn:hover{transform:scale(1.12);background:#cc0000}
+.yt-play-icon{width:0;height:0;border-style:solid;border-width:13px 0 13px 24px;border-color:transparent transparent transparent #fff;margin-left:6px}
+.yt-play-label{font-family:'Bebas Neue',sans-serif;font-size:.82rem;letter-spacing:3px;color:var(--blanco);opacity:.85}
+
+/* ── SECCIÓN DRONE / MALVINAS ─────────────────── */
+.drone-section{border-bottom:1px solid var(--gris-borde);position:relative;min-height:580px;display:flex;align-items:flex-end;overflow:hidden}
+/* Fondo: montaña patagónica/Ushuaia real */
+.drone-bg{position:absolute;inset:0;background-color:#0D0C0B;background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1800&q=88&auto=format&fit=crop');background-position:center;background-size:cover;background-repeat:no-repeat;filter:brightness(.22) saturate(.55)}
+.drone-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(13,12,11,1) 0%,rgba(13,12,11,.35) 55%,transparent 100%)}
+.drone-content{position:relative;z-index:2;width:100%;padding:80px 60px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:flex-end}
+.drone-text h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,5vw,6rem);line-height:.9;margin-bottom:20px}
+.drone-text h2 span{color:var(--naranja)}
+.drone-text p{font-family:'Crimson Pro',serif;font-size:1.1rem;color:var(--crema);line-height:1.75;margin-bottom:28px}
+.drone-right{display:flex;flex-direction:column;align-items:flex-end;gap:16px}
+.drone-badge{background:rgba(13,12,11,.88);border:1px solid var(--gris-borde);padding:18px 22px;backdrop-filter:blur(8px);text-align:right}
+.drone-badge strong{display:block;font-family:'Bebas Neue',sans-serif;font-size:2.2rem;color:var(--naranja);line-height:1}
+.drone-badge span{font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--crema)}
+
+/* ── REDES SOCIALES ───────────────────────────── */
+.social-proof{border-bottom:1px solid var(--gris-borde)}
+.social-proof-header{padding:80px 60px 50px;border-bottom:1px solid var(--gris-borde);display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.social-proof-header h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,3.5vw,4rem);line-height:1}
+.social-proof-header p{font-family:'Crimson Pro',serif;font-style:italic;color:var(--crema);max-width:320px;text-align:right;font-size:1rem;line-height:1.6}
+.social-cards{display:grid;grid-template-columns:repeat(3,1fr)}
+.social-card{padding:48px 38px;border-right:1px solid var(--gris-borde);display:flex;flex-direction:column;gap:20px}
+.social-card:last-child{border-right:none}
+.sc-platform{display:flex;align-items:center;gap:14px}
+.sc-icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sc-icon svg{width:22px;height:22px;fill:#fff}
+.sc-icon.ig{background:linear-gradient(45deg,var(--ig1),var(--ig2))}
+.sc-icon.fb{background:var(--fb)}
+.sc-icon.yt{background:var(--yt)}
+.sc-name{font-family:'Bebas Neue',sans-serif;font-size:1.45rem;letter-spacing:2px}
+.sc-handle{font-size:.7rem;letter-spacing:1px;color:var(--crema);opacity:.5}
+.sc-desc{font-family:'Crimson Pro',serif;font-size:.98rem;color:var(--crema);line-height:1.65;flex:1}
+/* Preview grid — colores sólidos garantizados como fallback */
+.sc-preview{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.sc-preview-item{aspect-ratio:1;overflow:hidden;position:relative}
+.sc-preview-item-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.sc-preview-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(40%);transition:filter .4s}
+.sc-preview-item:hover img{filter:grayscale(0%)}
+.sc-play-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.32);z-index:2}
+.sc-play-overlay div{width:0;height:0;border-style:solid;border-width:6px 0 6px 11px;border-color:transparent transparent transparent rgba(255,255,255,.9)}
+.sc-link{display:flex;align-items:center;justify-content:space-between;padding:13px 15px;border:1px solid var(--gris-borde);text-decoration:none;font-family:'Bebas Neue',sans-serif;font-size:.95rem;letter-spacing:2px;transition:background .3s,border-color .3s,color .3s}
+.sc-link.ig-link{color:var(--blanco)}
+.sc-link.ig-link:hover{background:rgba(220,39,67,.1);border-color:#dc2743;color:var(--ig1)}
+.sc-link.fb-link{color:var(--blanco)}
+.sc-link.fb-link:hover{background:rgba(24,119,242,.1);border-color:var(--fb);color:var(--fb)}
+.sc-link.yt-link{color:var(--blanco)}
+.sc-link.yt-link:hover{background:rgba(255,0,0,.1);border-color:var(--yt);color:var(--yt)}
+.sc-link-arrow{font-size:.8rem;opacity:.35}
+
+/* ── PROCESO ──────────────────────────────────── */
+.process{border-bottom:1px solid var(--gris-borde)}
+.process-header{padding:80px 60px 50px;border-bottom:1px solid var(--gris-borde)}
+.process-header h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,3.5vw,4rem);line-height:1;margin-top:16px}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr)}
+.process-step{padding:48px 36px;border-right:1px solid var(--gris-borde);position:relative}
+.process-step:last-child{border-right:none}
+.step-arrow{position:absolute;top:48px;right:-13px;width:26px;height:26px;background:var(--negro);border:1px solid var(--gris-borde);display:flex;align-items:center;justify-content:center;z-index:2;font-size:.65rem;color:var(--naranja)}
+.process-step:last-child .step-arrow{display:none}
+.step-num{font-family:'Bebas Neue',sans-serif;font-size:4.5rem;color:var(--gris-borde);line-height:1;margin-bottom:14px;transition:color .4s;display:block}
+.process-step:hover .step-num{color:var(--naranja)}
+.step-title{font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:1px;margin-bottom:10px;display:block}
+.step-desc{font-family:'Crimson Pro',serif;font-size:.96rem;color:var(--crema);line-height:1.65}
+
+/* ── MAPA PREMIUM ─────────────────────────────── */
+/* Usamos imagen estática del mapa en lugar de iframe
+   que puede quedar gris por política de X-Frame-Options */
+.location-section{border-bottom:1px solid var(--gris-borde);display:grid;grid-template-columns:1fr 1fr}
+.location-text{padding:80px 60px;border-right:1px solid var(--gris-borde)}
+.location-text h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,3.5vw,4rem);line-height:1;margin-bottom:24px}
+.location-text p{font-family:'Crimson Pro',serif;font-size:1.1rem;color:var(--crema);line-height:1.78;margin-bottom:18px}
+.location-detail{display:flex;gap:14px;align-items:flex-start;padding:17px 0;border-top:1px solid var(--gris-borde)}
+.location-detail:first-of-type{margin-top:26px}
+.location-detail-icon{font-size:1.05rem;margin-top:2px}
+.location-detail-text strong{display:block;font-size:.7rem;letter-spacing:2px;text-transform:uppercase;color:var(--naranja);margin-bottom:4px;font-weight:500}
+.location-detail-text p{font-family:'DM Sans',sans-serif;color:var(--blanco);font-size:.88rem;margin:0;line-height:1.5}
+.location-detail-text a{color:var(--naranja);text-decoration:none}
+/* Mapa: SVG vectorial animado + botón CTA — sin iframe, sin gris roto */
+.map-premium{position:relative;overflow:hidden;min-height:500px;background:#1C1B18;display:flex;flex-direction:column}
+.map-visual{flex:1;position:relative;overflow:hidden}
+/* Fondo de mapa oscuro premium con textura */
+.map-dark-bg{position:absolute;inset:0;background:
+  radial-gradient(ellipse 100% 100% at 50% 50%,#222018 0%,#191814 100%)}
+/* Grid de calles SVG decorativo */
+.map-grid-svg{position:absolute;inset:0;width:100%;height:100%;opacity:.18}
+/* Pin de ubicación central */
+.map-pin-wrap{position:absolute;top:50%;left:50%;transform:translate(-50%,-60%);display:flex;flex-direction:column;align-items:center;z-index:3}
+.map-pin-pulse{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;background:rgba(216,90,48,.15);animation:pulse 2.5s ease-out infinite}
+.map-pin-pulse-2{animation-delay:.8s;width:90px;height:90px;background:rgba(216,90,48,.07)}
+@keyframes pulse{0%{transform:translate(-50%,-50%) scale(0.6);opacity:1}100%{transform:translate(-50%,-50%) scale(2);opacity:0}}
+.map-pin-icon{position:relative;z-index:4}
+.map-pin-icon svg{width:48px;height:48px;filter:drop-shadow(0 4px 12px rgba(216,90,48,.5))}
+.map-label{margin-top:10px;background:rgba(13,12,11,.92);border:1px solid var(--gris-borde);padding:8px 16px;backdrop-filter:blur(8px);text-align:center;position:relative;z-index:4}
+.map-label strong{display:block;font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:2px;color:var(--blanco)}
+.map-label span{font-size:.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--crema);opacity:.6}
+/* Info strip inferior */
+.map-info-strip{background:rgba(26,25,23,.97);border-top:1px solid var(--gris-borde);padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.map-info-left{display:flex;flex-direction:column;gap:3px}
+.map-info-left strong{font-family:'Bebas Neue',sans-serif;font-size:.95rem;letter-spacing:2px;color:var(--blanco)}
+.map-info-left span{font-size:.68rem;letter-spacing:1px;color:var(--crema);opacity:.5;text-transform:uppercase}
+.map-cta-btn{background:var(--naranja);color:var(--negro);padding:11px 20px;font-size:.72rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;text-decoration:none;transition:background .3s;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.map-cta-btn:hover{background:var(--naranja-claro)}
+/* Coordenadas decorativas */
+.map-coords-badge{position:absolute;top:20px;right:20px;background:rgba(13,12,11,.88);border:1px solid var(--gris-borde);padding:8px 14px;backdrop-filter:blur(6px);z-index:3}
+.map-coords-badge p{font-family:'Bebas Neue',sans-serif;font-size:.85rem;letter-spacing:2px;color:var(--crema);opacity:.7}
+
+/* ── CONTACTO ─────────────────────────────────── */
+.contact-section{display:grid;grid-template-columns:1fr 1fr}
+.contact-left{padding:90px 60px;border-right:1px solid var(--gris-borde)}
+.contact-left h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,4vw,5.5rem);line-height:.9;margin-bottom:18px}
+.contact-left h2 span{color:var(--naranja)}
+.contact-left>p{font-family:'Crimson Pro',serif;font-size:1.05rem;color:var(--crema);line-height:1.72;margin-bottom:24px}
+.contact-platform-row{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:28px}
+.cp-badge{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid var(--gris-borde);text-decoration:none;font-size:.67rem;letter-spacing:2px;text-transform:uppercase;color:var(--crema);transition:border-color .3s,color .3s}
+.cp-badge:hover{border-color:var(--naranja);color:var(--blanco)}
+.cp-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.cp-ig .cp-dot{background:linear-gradient(45deg,var(--ig1),var(--ig2))}
+.cp-fb .cp-dot{background:var(--fb)}
+.cp-yt .cp-dot{background:var(--yt)}
+.cp-wa .cp-dot{background:var(--wa)}
+.contact-info{margin-top:28px}
+.contact-row{display:flex;align-items:flex-start;gap:16px;padding:15px 0;border-bottom:1px solid var(--gris-borde)}
+.contact-row:first-child{border-top:1px solid var(--gris-borde)}
+.contact-row-label{font-size:.66rem;letter-spacing:3px;text-transform:uppercase;color:var(--crema);width:86px;flex-shrink:0;padding-top:2px;opacity:.48}
+.contact-row-value{font-family:'Crimson Pro',serif;font-size:.97rem}
+.contact-row-value a{color:var(--blanco);text-decoration:none;transition:color .3s}
+.contact-row-value a:hover{color:var(--naranja)}
+.contact-right{padding:90px 60px;background:var(--gris-med);display:flex;flex-direction:column;gap:26px}
+.contact-right>p{font-family:'Crimson Pro',serif;font-style:italic;font-size:1.1rem;color:var(--crema);line-height:1.78}
+.social-links{display:flex;flex-direction:column}
+.social-link{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--gris-borde);text-decoration:none;color:var(--blanco);font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:2px;transition:color .3s,padding-left .3s}
+.social-link:first-child{border-top:1px solid var(--gris-borde)}
+.social-link:hover{color:var(--naranja);padding-left:8px}
+.sl-meta{display:flex;align-items:center;gap:10px}
+.sl-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.sl-ig .sl-dot{background:linear-gradient(45deg,var(--ig1),var(--ig2))}
+.sl-fb .sl-dot{background:var(--fb)}
+.sl-yt .sl-dot{background:var(--yt)}
+.sl-wa .sl-dot{background:var(--wa)}
+.slink-arrow{font-size:.82rem;opacity:.28;transition:opacity .3s}
+.social-link:hover .slink-arrow{opacity:1}
+.coords-block{margin-top:auto;padding-top:28px;border-top:1px solid var(--gris-borde)}
+.coords-block small{font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--crema);opacity:.35;display:block;margin-bottom:6px}
+.coords-block p{font-family:'Bebas Neue',sans-serif;font-size:1.45rem;color:var(--gris-borde);line-height:1}
+
+/* ── FOOTER ───────────────────────────────────── */
+footer{padding:26px 60px;border-top:1px solid var(--gris-borde);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.footer-left{display:flex;flex-direction:column;gap:9px}
+.footer-copy{font-size:.66rem;letter-spacing:2px;color:var(--crema);text-transform:uppercase;opacity:.38}
+.footer-social-row{display:flex;gap:18px}
+.footer-social-row a{font-size:.66rem;letter-spacing:2px;text-transform:uppercase;color:var(--crema);text-decoration:none;opacity:.42;transition:opacity .3s,color .3s;display:flex;align-items:center;gap:6px}
+.footer-social-row a:hover{opacity:1;color:var(--naranja)}
+.fsd{width:5px;height:5px;border-radius:50%;flex-shrink:0}
+.fsd-ig{background:linear-gradient(45deg,var(--ig1),var(--ig2))}
+.fsd-fb{background:var(--fb)}
+.fsd-yt{background:var(--yt)}
+.footer-logo{font-family:'Bebas Neue',sans-serif;font-size:1.15rem;letter-spacing:5px;color:var(--crema);opacity:.18}
+.footer-right{font-size:.66rem;letter-spacing:2px;color:var(--crema);text-transform:uppercase;opacity:.3;text-align:right;line-height:1.9}
+
+/* ── REVEAL ───────────────────────────────────── */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .75s ease,transform .75s cubic-bezier(0.16,1,0.3,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ── PHOTO UPLOAD ZONES ─────────────────────────── */
+/* Imagen cargada — ocupa todo el contenedor */
+.photo-slot{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;display:block;
+  background:var(--gris-med);
+}
+
+/* Zona de carga — se muestra cuando no hay foto */
+.upload-zone{
+  position:absolute;inset:0;z-index:4;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:0;
+  background:linear-gradient(145deg,#181714 0%,#1E1D1A 100%);
+  transition:background .3s;
+  cursor:pointer;
+}
+.upload-zone:hover{background:linear-gradient(145deg,#1E1C18 0%,#252319 100%)}
+
+/* Input file — invisible, cubre toda la zona para que todo el área sea tappable */
+.upload-zone input[type="file"]{
+  position:absolute;inset:0;width:100%;height:100%;
+  opacity:0;cursor:pointer;z-index:5;
+  font-size:0; /* evita que iOS muestre texto */
+}
+
+/* Contenido visual de la zona */
+.upload-zone-inner{
+  display:flex;flex-direction:column;align-items:center;
+  gap:10px;pointer-events:none;padding:16px;
+  text-align:center;
+}
+.upload-zone-icon{
+  width:36px;height:36px;opacity:.3;
+  stroke:var(--crema);flex-shrink:0;
+  transition:opacity .3s;
+}
+.upload-zone:hover .upload-zone-icon{opacity:.55}
+
+.upload-zone-label{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:.72rem;letter-spacing:3px;
+  text-transform:uppercase;color:var(--crema);
+  opacity:.4;line-height:1.5;
+  transition:opacity .3s;
+}
+.upload-zone:hover .upload-zone-label{opacity:.7}
+
+/* Botón visual "SUBIR FOTO" */
+.upload-zone-btn{
+  margin-top:8px;
+  padding:8px 18px;
+  border:1px solid rgba(200,184,154,.25);
+  font-family:'Bebas Neue',sans-serif;
+  font-size:.7rem;letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--crema);opacity:.4;
+  transition:border-color .3s,opacity .3s,background .3s;
+  pointer-events:none;
+}
+.upload-zone:hover .upload-zone-btn{
+  border-color:var(--naranja);
+  color:var(--naranja);
+  opacity:1;
+}
+
+/* Dashed border sutil alrededor de la zona */
+.upload-zone::before{
+  content:'';position:absolute;inset:6px;
+  border:1px dashed rgba(200,184,154,.1);
+  pointer-events:none;z-index:0;
+  transition:border-color .3s;
+}
+.upload-zone:hover::before{border-color:rgba(216,90,48,.25)}
+
+/* Zona cuadrada — para previews de redes */
+.upload-zone-sm{
+  position:absolute;inset:0;z-index:4;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:5px;
+  background:linear-gradient(145deg,#181714 0%,#1E1D1A 100%);
+  cursor:pointer;transition:background .3s;
+}
+.upload-zone-sm:hover{background:#222018}
+.upload-zone-sm input[type="file"]{
+  position:absolute;inset:0;width:100%;height:100%;
+  opacity:0;cursor:pointer;z-index:5;font-size:0;
+}
+.upload-zone-sm-inner{pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:4px}
+.upload-zone-sm-inner svg{width:18px;height:18px;opacity:.22;stroke:var(--crema)}
+.upload-zone-sm-inner span{
+  font-size:.55rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--crema);opacity:.28;text-align:center;
+  display:block;line-height:1.3;
+}
+.upload-zone-sm:hover .upload-zone-sm-inner svg{opacity:.45}
+.upload-zone-sm:hover .upload-zone-sm-inner span{opacity:.6}
+
+/* Cuando ya hay foto: ocultar la zona de carga */
+.upload-zone.has-photo,
+.upload-zone-sm.has-photo{display:none}
+
+/* ── RESPONSIVE ───────────────────────────────── */
+@media(max-width:1100px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat-item:nth-child(2){border-right:none}
+  .stat-item:nth-child(3){border-top:1px solid var(--gris-borde);border-right:1px solid var(--gris-borde)}
+  .stat-item:nth-child(4){border-top:1px solid var(--gris-borde);border-right:none}
+  .catalogo-banner{padding:28px 40px}
+  .knives-grid{grid-template-columns:repeat(2,1fr)}
+  .knife-card:nth-child(3n){border-right:1px solid var(--gris-borde)}
+  .knife-card:nth-child(2n){border-right:none}
+  .knife-featured{grid-template-columns:1fr}
+  .knife-featured-text{border-left:none;border-top:1px solid var(--gris-borde);padding:48px 40px}
+  .yt-showcase{grid-template-columns:1fr}
+  .yt-text{border-right:none;border-bottom:1px solid var(--gris-borde)}
+  .yt-visual{min-height:360px}
+  .social-cards{grid-template-columns:1fr}
+  .social-card{border-right:none;border-bottom:1px solid var(--gris-borde)}
+  .social-card:last-child{border-bottom:none}
+  .drone-content{grid-template-columns:1fr;gap:28px}
+  .drone-right{align-items:flex-start;flex-direction:row}
+  .process-steps{grid-template-columns:repeat(2,1fr)}
+  .process-step:nth-child(2){border-right:none}
+  .process-step:nth-child(3){border-top:1px solid var(--gris-borde);border-right:1px solid var(--gris-borde)}
+  .process-step:nth-child(4){border-top:1px solid var(--gris-borde);border-right:none}
+  .process-step:nth-child(3) .step-arrow,.process-step:nth-child(4) .step-arrow{display:none}
+  .location-section{grid-template-columns:1fr}
+  .location-text{border-right:none;border-bottom:1px solid var(--gris-borde);padding:60px 40px}
+  .map-premium{min-height:380px}
+}
+@media(max-width:768px){
+  nav{padding:16px 20px}
+  .nav-links{display:none}
+  .nav-hamburger{display:flex}
+  .hero{padding:0 20px 60px;min-height:88vh}
+  .hero-coords,.hero-line-v,.scroll-hint,.hero-socials{display:none}
+  .hero h1{font-size:clamp(3.5rem,14vw,6rem)}
+  .hero-bottom{flex-direction:column;align-items:flex-start}
+  .catalogo-banner{flex-direction:column;padding:28px 20px}
+  .about{grid-template-columns:1fr}
+  .about-text{padding:50px 20px;border-right:none;border-bottom:1px solid var(--gris-borde)}
+  .about-visual{min-height:300px}
+  .knives-header{flex-direction:column;align-items:flex-start;padding:50px 20px 36px}
+  .knives-header-right{text-align:left;max-width:100%}
+  .knives-grid{grid-template-columns:1fr}
+  .knife-card{border-right:none!important}
+  .knife-featured{grid-template-columns:1fr}
+  .knife-featured-text{padding:34px 20px;border-left:none;border-top:1px solid var(--gris-borde)}
+  .section-header{padding:50px 20px 0}
+  .portfolio-grid{grid-template-columns:1fr}
+  .portfolio-item{border-right:none}
+  .portfolio-cta{padding:26px 20px;flex-direction:column;align-items:flex-start}
+  .yt-text{padding:50px 20px}
+  .yt-metrics{flex-wrap:wrap;gap:16px}
+  .drone-section{min-height:auto}
+  .drone-content{padding:50px 20px;grid-template-columns:1fr}
+  .drone-text h2{font-size:clamp(2.5rem,12vw,5rem)}
+  .social-proof-header{flex-direction:column;align-items:flex-start;padding:50px 20px 36px}
+  .social-proof-header p{text-align:left;max-width:100%}
+  .social-card{padding:34px 20px}
+  .process-header{padding:50px 20px 36px}
+  .process-steps{grid-template-columns:1fr}
+  .process-step{border-right:none!important;border-top:1px solid var(--gris-borde)}
+  .process-step:first-child{border-top:none}
+  .step-arrow{display:none!important}
+  .location-text{padding:50px 20px}
+  .map-premium{min-height:320px}
+  .map-info-strip{padding:14px 20px}
+  .contact-section{grid-template-columns:1fr}
+  .contact-left{padding:50px 20px;border-right:none;border-bottom:1px solid var(--gris-borde)}
+  .contact-right{padding:50px 20px}
+  footer{padding:20px;flex-direction:column;align-items:flex-start;gap:14px}
+  .footer-right{text-align:left}
+}
+</style>
+</head>
+<body>
+
+<!-- ── MOBILE MENU ─────────────────────────────── -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#catalogo-section" onclick="closeMobile()">Catálogo</a>
+  <a href="#cuchillos" onclick="closeMobile()">Colección</a>
+  <a href="#proyectos" onclick="closeMobile()">Portafolio</a>
+  <a href="#contacto" onclick="closeMobile()">Contacto</a>
+  <div class="mobile-socials">
+    <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" target="_blank" rel="noopener" style="border-color:var(--oro);color:var(--oro)">CAT</a>
+    <a href="https://www.instagram.com/forja_vn" target="_blank" rel="noopener">IG</a>
+    <a href="https://www.facebook.com/share/18ijyrUXcC/" target="_blank" rel="noopener">FB</a>
+    <a href="https://www.youtube.com/@forjavn" target="_blank" rel="noopener">YT</a>
+    <a href="https://wa.me/5492964524899" target="_blank" rel="noopener" style="color:var(--naranja)">WA</a>
+  </div>
+</div>
+
+<!-- ── NAV ────────────────────────────────────── -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-mark"></div>
+    FORJA VN
+  </a>
+  <div class="nav-links">
+    <a href="#cuchillos">Colección</a>
+    <a href="#proyectos">Portafolio</a>
+    <a href="#redes">Redes</a>
+    <a href="#contacto">Contacto</a>
+    <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="nav-catalogo" target="_blank" rel="noopener">▸ Catálogo</a>
+    <a href="https://wa.me/5492964524899" class="nav-cta" target="_blank" rel="noopener">Cotizar</a>
+  </div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── HERO ───────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-bg-img"></div>
+  <div class="hero-bg-grad"></div>
+  <div class="hero-line-v"></div>
+  <div class="hero-coords">54°48'S · 68°18'W</div>
+
+  <!-- Pastillas laterales de redes -->
+  <div class="hero-socials">
+    <a href="https://www.instagram.com/forja_vn" class="hero-social-pill pill-ig" target="_blank" rel="noopener"><span class="pill-dot"></span>INSTAGRAM</a>
+    <a href="https://www.facebook.com/share/18ijyrUXcC/" class="hero-social-pill pill-fb" target="_blank" rel="noopener"><span class="pill-dot"></span>FACEBOOK</a>
+    <a href="https://www.youtube.com/@forjavn" class="hero-social-pill pill-yt" target="_blank" rel="noopener"><span class="pill-dot"></span>YOUTUBE</a>
+    <a href="https://wa.me/5492964524899" class="hero-social-pill pill-wa" target="_blank" rel="noopener"><span class="pill-dot"></span>WHATSAPP</a>
+  </div>
+
+  <div class="hero-eyebrow">Cuchillos Artesanales Premium · Tierra del Fuego</div>
+  <h1>
+    <span class="hline"><span class="word">FORJADO EN EL</span></span>
+    <span class="hline"><span class="word">FIN DEL MUNDO</span></span>
+  </h1>
+  <div class="hero-bottom">
+    <p class="hero-desc">Cada cuchillo que sale de nuestro taller lleva el filo del viento patagónico. Piezas únicas, artesanales, para quienes entienden que la calidad no se improvisa — y dura para siempre.</p>
+    <div class="cta-btns">
+      <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="btn-catalogo" target="_blank" rel="noopener">▸ VER CATÁLOGO PREMIUM</a>
+      <a href="https://wa.me/5492964524899" class="btn-gold" target="_blank" rel="noopener">COTIZAR AHORA</a>
+      <a href="https://www.instagram.com/forja_vn" class="btn-secondary" target="_blank" rel="noopener">INSTAGRAM</a>
+      <a href="https://www.youtube.com/@forjavn" class="btn-yt" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        YOUTUBE
+      </a>
+    </div>
+  </div>
+  <div class="scroll-hint">↓ &nbsp; Scroll</div>
+</section>
+
+<!-- ── MARQUEE ─────────────────────────────────── -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-item">CUCHILLOS ARTESANALES <span class="marquee-dot"></span> ALTA GAMA <span class="marquee-dot"></span> PERSONALIZADOS <span class="marquee-dot"></span> COLECCIÓN PREMIUM <span class="marquee-dot"></span> REGALO EMPRESARIAL <span class="marquee-dot"></span> USO PROFESIONAL <span class="marquee-dot"></span> TIERRA DEL FUEGO <span class="marquee-dot"></span> FORJADO A MANO <span class="marquee-dot"></span> VER CATÁLOGO <span class="marquee-dot"></span></div>
+    <div class="marquee-item">CUCHILLOS ARTESANALES <span class="marquee-dot"></span> ALTA GAMA <span class="marquee-dot"></span> PERSONALIZADOS <span class="marquee-dot"></span> COLECCIÓN PREMIUM <span class="marquee-dot"></span> REGALO EMPRESARIAL <span class="marquee-dot"></span> USO PROFESIONAL <span class="marquee-dot"></span> TIERRA DEL FUEGO <span class="marquee-dot"></span> FORJADO A MANO <span class="marquee-dot"></span> VER CATÁLOGO <span class="marquee-dot"></span></div>
+  </div>
+</div>
+
+<!-- ── STATS ───────────────────────────────────── -->
+<section class="stats reveal">
+  <div class="stat-item">
+    <span class="stat-num">10<span class="stat-unit">+</span></span>
+    <span class="stat-label">Años de experiencia</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">430<span class="stat-unit">+</span></span>
+    <span class="stat-label">Proyectos terminados</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">100<span class="stat-unit">%</span></span>
+    <span class="stat-label">Artesanal · A mano</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">1<span class="stat-unit">°</span></span>
+    <span class="stat-label">Marca premium del sur</span>
+  </div>
+</section>
+
+<!-- ── CATÁLOGO BANNER ─────────────────────────── -->
+<div class="catalogo-banner reveal" id="catalogo-section">
+  <div class="catalogo-banner-text">
+    <h3>CATÁLOGO PREMIUM 2025 — DISPONIBLE AHORA</h3>
+    <p>Colecciones completas, especificaciones técnicas, precios y opciones de personalización. Todo en un solo lugar.</p>
+  </div>
+  <div class="catalogo-banner-btns">
+    <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="btn-catalogo" target="_blank" rel="noopener">▸ VER CATÁLOGO COMPLETO</a>
+    <a href="https://wa.me/5492964524899" class="btn-secondary" target="_blank" rel="noopener">CONSULTAR POR WHATSAPP</a>
+  </div>
+</div>
+
+<!-- ── ABOUT / ORIGEN ─────────────────────────── -->
+<section class="about">
+  <div class="about-text reveal">
+    <div class="section-eyebrow gold">El origen de la forja</div>
+    <h2>ACERO QUE NACE DEL VIENTO PATAGÓNICO</h2>
+    <p>Forja VN nació en Río Grande, Tierra del Fuego — el extremo sur donde las temperaturas forjan tanto el carácter como el acero. Más de una década perfeccionando cada filo, cada mango, cada detalle que convierte un cuchillo en una obra.</p>
+    <p>No producimos en serie. Cada pieza es única, concebida con precisión y terminada a mano. El resultado es un objeto que dura décadas, que se hereda, que cuenta una historia más poderosa que cualquier marca de fábrica.</p>
+    <p>Nuestros cuchillos son para quienes no se conforman con lo ordinario. Para quienes entienden el valor real de lo hecho con tiempo, conocimiento y fuego.</p>
+    <div class="cta-btns" style="margin-top:32px">
+      <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="btn-catalogo" target="_blank" rel="noopener">▸ VER CATÁLOGO</a>
+      <a href="https://wa.me/5492964524899" class="btn-gold" target="_blank" rel="noopener">CONSULTAR PRECIO</a>
+    </div>
+  </div>
+  <div class="about-visual reveal">
+    <!-- ══ FOTO PROPIA ══ Reemplazá src="" con tu foto: src="fotos/ushuaia.jpg" -->
+    <img src="" alt="Montañas de Ushuaia, TDF" class="photo-slot" onerror="this.style.display='none'">
+    <div class="photo-slot-label" id="slot-tdf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 20l4-8 4 4 4-6 6 10H3z"/><circle cx="18" cy="6" r="2"/></svg>
+      <span>TU FOTO AQUÍ<br>Montaña de Ushuaia · TDF</span>
+    </div>
+    <div class="about-badge">
+      <span>TDF</span>
+      <small>Tierra del Fuego · Argentina</small>
+    </div>
+  </div>
+</section>
+
+<!-- ── CUCHILLOS — COLECCIÓN ───────────────────── -->
+<section class="knives-section" id="cuchillos">
+  <div class="knives-header reveal">
+    <div>
+      <div class="section-eyebrow gold">Colección Premium 2025</div>
+      <h2>CADA FILO<br>ES UNA OBRA</h2>
+    </div>
+    <div class="knives-header-right">
+      <p>Piezas artesanales únicas, forjadas una por una. Para uso profesional, colección, regalo de alta gama o personalización total.</p>
+      <div class="cta-btns" style="justify-content:flex-end;margin-top:12px">
+        <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="btn-catalogo" target="_blank" rel="noopener">▸ CATÁLOGO COMPLETO</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="knives-grid">
+    <div class="knife-card reveal">
+      <div class="knife-card-img">
+        <!-- ══ FOTO PROPIA ══ src="fotos/patagonico-i.jpg" -->
+        <img src="" alt="Patagónico I" class="photo-slot" onerror="this.style.display='none'">
+        <div class="photo-slot-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span>PATAGÓNICO I<br>Tu foto aquí</span>
+        </div>
+      </div>
+      <div class="knife-card-body">
+        <span class="knife-badge">Alta Gama</span>
+        <span class="knife-name">PATAGÓNICO I</span>
+        <p class="knife-desc">Hoja de acero inoxidable de alta aleación, mango en madera patagónica nativa. Equilibrio excepcional, filo de precisión quirúrgica. Para chefs y coleccionistas exigentes.</p>
+        <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="knife-cta" target="_blank" rel="noopener">Ver en catálogo ↗</a>
+      </div>
+    </div>
+    <div class="knife-card reveal">
+      <div class="knife-card-img">
+        <!-- ══ FOTO PROPIA ══ src="fotos/austral-ii.jpg" -->
+        <img src="" alt="Austral II" class="photo-slot" onerror="this.style.display='none'">
+        <div class="photo-slot-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span>AUSTRAL II<br>Tu foto aquí</span>
+        </div>
+      </div>
+      <div class="knife-card-body">
+        <span class="knife-badge">Colección</span>
+        <span class="knife-name">AUSTRAL II</span>
+        <p class="knife-desc">Pieza de colección forjada a mano con grabado personalizado incluido. Perfecta como regalo empresarial de alto impacto, recordatorio institucional o hito personal.</p>
+        <a href="https://wa.me/5492964524899" class="knife-cta" target="_blank" rel="noopener">Consultar disponibilidad ↗</a>
+      </div>
+    </div>
+    <div class="knife-card reveal">
+      <div class="knife-card-img">
+        <!-- ══ FOTO PROPIA ══ src="fotos/fueguino-iii.jpg" -->
+        <img src="" alt="Fueguino III" class="photo-slot" onerror="this.style.display='none'">
+        <div class="photo-slot-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          <span>FUEGUINO III<br>Tu foto aquí</span>
+        </div>
+      </div>
+      <div class="knife-card-body">
+        <span class="knife-badge">Personalizado</span>
+        <span class="knife-name">FUEGUINO III</span>
+        <p class="knife-desc">Diseñado junto al cliente desde cero. Medidas, acero, mango y acabado a elección total. Una pieza irrepetible que lleva tu nombre, logo o dedicatoria grabada con láser.</p>
+        <a href="https://wa.me/5492964524899" class="knife-cta" target="_blank" rel="noopener">Diseñar el mío ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PIEZA DESTACADA -->
+  <div class="knife-featured reveal">
+    <div class="knife-featured-img">
+      <!-- ══ FOTO PROPIA ══ src="fotos/pieza-insignia.jpg" -->
+      <img src="" alt="Pieza Insignia" class="photo-slot" onerror="this.style.display='none'">
+      <div class="photo-slot-label">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+        <span>PIEZA INSIGNIA<br>Tu foto principal aquí</span>
+      </div>
+    </div>
+    <div class="knife-featured-text">
+      <div class="section-eyebrow gold">Pieza Insignia</div>
+      <h3>EL CUCHILLO QUE SE HEREDA</h3>
+      <p>Hay objetos que se usan y hay objetos que permanecen. Un cuchillo Forja VN no es solo una herramienta — es un símbolo de carácter, de oficio real, de pertenencia al lugar más austral del mundo. Cada pieza tiene garantía de por vida sobre filo y ensamble.</p>
+      <div class="knife-specs">
+        <div class="knife-spec-row"><span class="knife-spec-label">Acero</span><span class="knife-spec-val">INOX de alta aleación</span></div>
+        <div class="knife-spec-row"><span class="knife-spec-label">Mango</span><span class="knife-spec-val">Madera / Cuero / Resina</span></div>
+        <div class="knife-spec-row"><span class="knife-spec-label">Proceso</span><span class="knife-spec-val">100% artesanal · A mano</span></div>
+        <div class="knife-spec-row"><span class="knife-spec-label">Personalización</span><span class="knife-spec-val">Grabado · Logo · Nombre</span></div>
+        <div class="knife-spec-row"><span class="knife-spec-label">Garantía</span><span class="knife-spec-val">De por vida</span></div>
+        <div class="knife-spec-row"><span class="knife-spec-label">Envío</span><span class="knife-spec-val">Todo el país · Embalaje premium</span></div>
+      </div>
+      <div class="cta-btns">
+        <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="btn-catalogo" target="_blank" rel="noopener">▸ VER EN CATÁLOGO</a>
+        <a href="https://wa.me/5492964524899" class="btn-gold" target="_blank" rel="noopener">COMPRAR ESTA PIEZA</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PORTAFOLIO ──────────────────────────────── -->
+<section class="portfolio-section" id="proyectos">
+  <div class="section-header reveal">
+    <div>
+      <div class="section-eyebrow">Trabajos reales</div>
+      <h2>PORTAFOLIO</h2>
+    </div>
+    <a href="https://www.youtube.com/@forjavn" target="_blank" rel="noopener" class="section-header-link">Ver trabajos completos en YouTube →</a>
+  </div>
+  <div class="portfolio-grid">
+    <div class="portfolio-item">
+      <!-- ══ FOTO PROPIA ══ src="fotos/portfolio-1.jpg" -->
+      <img src="" alt="Patagónico I" class="photo-slot" onerror="this.style.display='none'">
+      <div class="photo-slot-label">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+        <span>PATAGÓNICO I</span>
+      </div>
+      <div class="portfolio-overlay">
+        <span>Colección · Alta Gama</span>
+        <h3>PATAGÓNICO I — CHEF</h3>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <!-- ══ FOTO PROPIA ══ src="fotos/portfolio-2.jpg" -->
+      <img src="" alt="Fueguino III" class="photo-slot" onerror="this.style.display='none'">
+      <div class="photo-slot-label">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+        <span>FUEGUINO III</span>
+      </div>
+      <div class="portfolio-overlay">
+        <span>Personalizado · Grabado</span>
+        <h3>FUEGUINO III — REGALO</h3>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <!-- ══ FOTO PROPIA ══ src="fotos/portfolio-3.jpg" -->
+      <img src="" alt="Austral II" class="photo-slot" onerror="this.style.display='none'">
+      <div class="photo-slot-label">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+        <span>AUSTRAL II</span>
+      </div>
+      <div class="portfolio-overlay">
+        <span>Colección · Herencia</span>
+        <h3>AUSTRAL II — PREMIUM</h3>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <!-- ══ FOTO PROPIA ══ src="fotos/portfolio-4.jpg" -->
+      <img src="" alt="Edición Limitada TDF" class="photo-slot" onerror="this.style.display='none'">
+      <div class="photo-slot-label">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+        <span>EDICIÓN LIMITADA TDF</span>
+      </div>
+      <div class="portfolio-overlay">
+        <span>Artesanal · Edición Limitada</span>
+        <h3>EDICIÓN LIMITADA TDF</h3>
+      </div>
+    </div>
+  </div>
+  <div class="portfolio-cta reveal">
+    <p>Ver el proceso completo, los trabajos terminados y el detrás de escena del taller.</p>
+    <div class="portfolio-cta-btns">
+      <a href="https://www.youtube.com/@forjavn" class="btn-yt" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        VER EN YOUTUBE
+      </a>
+      <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="btn-catalogo" target="_blank" rel="noopener">▸ VER CATÁLOGO</a>
+      <a href="https://wa.me/5492964524899" class="btn-gold" target="_blank" rel="noopener">COTIZAR PIEZA</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── YOUTUBE SHOWCASE ────────────────────────── -->
+<section class="yt-showcase">
+  <div class="yt-text reveal">
+    <div class="section-eyebrow" style="color:#FF0000">
+      <span style="display:block;width:28px;height:1px;background:#FF0000"></span>
+      Canal de YouTube
+    </div>
+    <h2>MIRÁ NUESTROS<br><em>TRABAJOS</em><br>COMPLETOS</h2>
+    <p>Cada cuchillo que forjamos tiene su historia filmada. El proceso de creación, el taller en plena producción, las tomas aéreas del paisaje fueguino y el resultado final — todo documentado en 4K en nuestro canal de YouTube.</p>
+    <div class="yt-metrics">
+      <div class="yt-metric"><strong>4K</strong><span>Resolución mínima</span></div>
+      <div class="yt-metric"><strong>HD</strong><span>Producción propia</span></div>
+      <div class="yt-metric"><strong>TDF</strong><span>Filmado en el sur</span></div>
+    </div>
+    <div class="cta-btns">
+      <a href="https://www.youtube.com/@forjavn" class="btn-yt" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        IR AL CANAL
+      </a>
+      <a href="https://www.youtube.com/@forjavn" class="btn-secondary" target="_blank" rel="noopener">SUSCRIBIRSE</a>
+    </div>
+  </div>
+  <!-- Visual: thumbnail de producción cinematográfica con play real -->
+  <a href="https://www.youtube.com/@forjavn" class="yt-visual" target="_blank" rel="noopener" aria-label="Ver canal YouTube Forja VN">
+    <!-- ══ FOTO PROPIA ══ src="fotos/youtube-thumbnail.jpg" -->
+    <img src="" alt="YouTube Forja VN" class="photo-slot" onerror="this.style.display='none'">
+    <div class="photo-slot-yt">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 10l-6 3.5L15 17V10z"/><rect x="2" y="4" width="20" height="16" rx="3"/></svg>
+      <span>TU THUMBNAIL DE YOUTUBE</span>
+    </div>
+    <div class="yt-play-overlay">
+      <div class="yt-play-btn">
+        <div class="yt-play-icon"></div>
+      </div>
+      <p class="yt-play-label">VER TRABAJOS COMPLETOS EN YOUTUBE</p>
+    </div>
+  </a>
+</section>
+
+<!-- ── SECCIÓN DRONE / PATAGONIA / MALVINAS ────── -->
+<section class="drone-section">
+  <div class="drone-bg"></div>
+  <div class="drone-grad"></div>
+  <div class="drone-content">
+    <div class="drone-text reveal">
+      <div class="section-eyebrow">Tierra del Fuego · 2 de Abril</div>
+      <h2>DESDE EL SUR<br><span>MÁS PROFUNDO</span></h2>
+      <p>El mismo territorio que vio nacer cada pieza de Forja VN. Tierra de héroes, de viento que dobla los árboles pero no las convicciones. Nuestros cuchillos llevan en el alma la memoria de este suelo — de las montañas que custodian el sur, de quienes dieron todo por defenderlo. Cada filo es un homenaje.</p>
+      <div class="cta-btns" style="margin-top:8px">
+        <a href="https://www.youtube.com/@forjavn" class="btn-yt" target="_blank" rel="noopener">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          VER PRODUCCIÓN DRONE
+        </a>
+        <a href="https://www.instagram.com/forja_vn" class="btn-secondary" target="_blank" rel="noopener">INSTAGRAM</a>
+      </div>
+    </div>
+    <div class="drone-right reveal">
+      <div class="drone-badge"><strong>4K</strong><span>Drone cinematográfico</span></div>
+      <div class="drone-badge"><strong>TDF</strong><span>Tierra del Fuego · Patagonia</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── REDES SOCIALES ──────────────────────────── -->
+<section class="social-proof" id="redes">
+  <div class="social-proof-header reveal">
+    <div>
+      <div class="section-eyebrow">Presencia digital</div>
+      <h2>SEGUÍ NUESTROS<br>TRABAJOS REALES</h2>
+    </div>
+    <p>Tres plataformas, un nivel de producción. Seguinos donde más te guste consumir contenido real de alto valor.</p>
+  </div>
+  <div class="social-cards">
+
+    <!-- INSTAGRAM -->
+    <div class="social-card reveal">
+      <div class="sc-platform">
+        <div class="sc-icon ig">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </div>
+        <div><div class="sc-name">INSTAGRAM</div><div class="sc-handle">@forja_vn</div></div>
+      </div>
+      <p class="sc-desc">Cuchillos en proceso, piezas terminadas, detrás de escena del taller y el paisaje del fin del mundo. Contenido real publicado con frecuencia.</p>
+      <div class="sc-preview">
+        <!-- ══ FOTOS PROPIAS ══ Reemplazá src="" en cada una -->
+        <div class="sc-preview-item">
+          <img src="" alt="IG 1" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>IG 1</span></div></div>
+        </div>
+        <div class="sc-preview-item">
+          <img src="" alt="IG 2" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>IG 2</span></div></div>
+        </div>
+        <div class="sc-preview-item">
+          <img src="" alt="IG 3" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>IG 3</span></div></div>
+        </div>
+      </div>
+      <a href="https://www.instagram.com/forja_vn" class="sc-link ig-link" target="_blank" rel="noopener">
+        VER PERFIL COMPLETO <span class="sc-link-arrow">↗</span>
+      </a>
+    </div>
+
+    <!-- FACEBOOK -->
+    <div class="social-card reveal">
+      <div class="sc-platform">
+        <div class="sc-icon fb">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </div>
+        <div><div class="sc-name">FACEBOOK</div><div class="sc-handle">Forja VN</div></div>
+      </div>
+      <p class="sc-desc">Novedades de la colección, nuevas piezas disponibles y contacto directo. Seguinos para enterarte primero cuando sale una edición limitada.</p>
+      <div class="sc-preview">
+        <!-- ══ FOTOS PROPIAS ══ Reemplazá src="" en cada una -->
+        <div class="sc-preview-item">
+          <img src="" alt="FB 1" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>FB 1</span></div></div>
+        </div>
+        <div class="sc-preview-item">
+          <img src="" alt="FB 2" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>FB 2</span></div></div>
+        </div>
+        <div class="sc-preview-item">
+          <img src="" alt="FB 3" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>FB 3</span></div></div>
+        </div>
+      </div>
+      <a href="https://www.facebook.com/share/18ijyrUXcC/" class="sc-link fb-link" target="_blank" rel="noopener">
+        VER PÁGINA EN FACEBOOK <span class="sc-link-arrow">↗</span>
+      </a>
+    </div>
+
+    <!-- YOUTUBE -->
+    <div class="social-card reveal">
+      <div class="sc-platform">
+        <div class="sc-icon yt">
+          <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </div>
+        <div><div class="sc-name">YOUTUBE</div><div class="sc-handle">@forjavn</div></div>
+      </div>
+      <p class="sc-desc">El proceso completo de cada pieza, producciones drone 4K sobre Patagonia y el making-of de la colección. La prueba visual de todo lo que afirmamos.</p>
+      <div class="sc-preview">
+        <!-- ══ FOTOS PROPIAS ══ Reemplazá src="" en cada una (thumbnails de tus videos) -->
+        <div class="sc-preview-item">
+          <img src="" alt="YT 1" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>YT 1</span></div></div>
+          <div class="sc-play-overlay"><div></div></div>
+        </div>
+        <div class="sc-preview-item">
+          <img src="" alt="YT 2" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>YT 2</span></div></div>
+          <div class="sc-play-overlay"><div></div></div>
+        </div>
+        <div class="sc-preview-item">
+          <img src="" alt="YT 3" class="photo-slot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div class="photo-slot-square"><div class="photo-slot-square-inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>YT 3</span></div></div>
+          <div class="sc-play-overlay"><div></div></div>
+        </div>
+      </div>
+      <a href="https://www.youtube.com/@forjavn" class="sc-link yt-link" target="_blank" rel="noopener">
+        IR AL CANAL DE YOUTUBE <span class="sc-link-arrow">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESO DE PEDIDO ────────────────────────── -->
+<section class="process" id="proceso">
+  <div class="process-header reveal">
+    <div class="section-eyebrow">Cómo pedirlo</div>
+    <h2>EL PROCESO DE TU PIEZA</h2>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal">
+      <div class="step-arrow">▶</div>
+      <span class="step-num">01</span>
+      <span class="step-title">CONSULTA</span>
+      <p class="step-desc">Nos escribís por WhatsApp o visitás el catálogo online. Describís lo que necesitás: tipo de cuchillo, uso, materiales y personalización.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-arrow">▶</div>
+      <span class="step-num">02</span>
+      <span class="step-title">DISEÑO</span>
+      <p class="step-desc">Enviamos boceto, dimensiones y materiales sugeridos. Ajustamos hasta que la pieza sea exactamente lo que imaginaste — sin apuro.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-arrow">▶</div>
+      <span class="step-num">03</span>
+      <span class="step-title">FORJA</span>
+      <p class="step-desc">Fabricamos tu cuchillo a mano en el taller de Río Grande. El proceso toma entre 15 y 30 días según complejidad. Calidad sin atajos.</p>
+    </div>
+    <div class="process-step reveal">
+      <span class="step-num">04</span>
+      <span class="step-title">ENTREGA</span>
+      <p class="step-desc">Embalaje premium, envío seguro a todo el país y certificado de autenticidad artesanal. Tu pieza llega lista para usar o regalar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── UBICACIÓN + MAPA PREMIUM (sin iframe) ───── -->
+<section class="location-section" id="ubicacion">
+  <div class="location-text reveal">
+    <div class="section-eyebrow">Taller &amp; Showroom</div>
+    <h2>RÍO GRANDE, TIERRA DEL FUEGO</h2>
+    <p>Nuestro taller está en Río Grande, la ciudad más austral de producción artesanal en Argentina. Forjamos y despachamos desde el fin del mundo hacia todo el país — con la misma precisión en cada envío.</p>
+    <p>Si estás en la zona podés visitarnos y ver el proceso en vivo. Para el resto del país coordinamos envío seguro con seguimiento completo.</p>
+    <div class="location-detail">
+      <div class="location-detail-icon">📍</div>
+      <div class="location-detail-text">
+        <strong>Taller</strong>
+        <p>Río Grande, Tierra del Fuego, Argentina</p>
+      </div>
+    </div>
+    <div class="location-detail">
+      <div class="location-detail-icon">💬</div>
+      <div class="location-detail-text">
+        <strong>WhatsApp</strong>
+        <p><a href="https://wa.me/5492964524899">+54 9 2964 524899</a></p>
+      </div>
+    </div>
+    <div class="location-detail">
+      <div class="location-detail-icon">📦</div>
+      <div class="location-detail-text">
+        <strong>Envíos</strong>
+        <p>Todo el país · Embalaje premium · Seguro incluido</p>
+      </div>
+    </div>
+    <div class="location-detail">
+      <div class="location-detail-icon">🕐</div>
+      <div class="location-detail-text">
+        <strong>Atención</strong>
+        <p>Lunes a Viernes, 9:00 – 18:00 hs (ART)</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAPA PREMIUM — SVG vectorial, sin iframe roto, siempre visible -->
+  <div class="map-premium">
+    <div class="map-visual">
+      <div class="map-dark-bg"></div>
+      <!-- Grid de calles decorativo SVG -->
+      <svg class="map-grid-svg" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <!-- Calles horizontales -->
+        <line x1="0" y1="80" x2="600" y2="80" stroke="#C8B89A" stroke-width="1"/>
+        <line x1="0" y1="160" x2="600" y2="160" stroke="#C8B89A" stroke-width="0.5"/>
+        <line x1="0" y1="240" x2="600" y2="240" stroke="#C8B89A" stroke-width="1.5"/>
+        <line x1="0" y1="320" x2="600" y2="320" stroke="#C8B89A" stroke-width="0.5"/>
+        <line x1="0" y1="400" x2="600" y2="400" stroke="#C8B89A" stroke-width="1"/>
+        <!-- Calles verticales -->
+        <line x1="80" y1="0" x2="80" y2="500" stroke="#C8B89A" stroke-width="0.5"/>
+        <line x1="180" y1="0" x2="180" y2="500" stroke="#C8B89A" stroke-width="1"/>
+        <line x1="300" y1="0" x2="300" y2="500" stroke="#C8B89A" stroke-width="1.5"/>
+        <line x1="420" y1="0" x2="420" y2="500" stroke="#C8B89A" stroke-width="1"/>
+        <line x1="520" y1="0" x2="520" y2="500" stroke="#C8B89A" stroke-width="0.5"/>
+        <!-- Bloques ciudad -->
+        <rect x="90" y="90" width="80" height="60" fill="#C8B89A" opacity=".04"/>
+        <rect x="190" y="90" width="100" height="60" fill="#C8B89A" opacity=".06"/>
+        <rect x="310" y="90" width="100" height="60" fill="#C8B89A" opacity=".04"/>
+        <rect x="90" y="170" width="80" height="60" fill="#C8B89A" opacity=".05"/>
+        <rect x="190" y="170" width="100" height="60" fill="#C8B89A" opacity=".03"/>
+        <rect x="310" y="170" width="100" height="60" fill="#C8B89A" opacity=".06"/>
+        <rect x="430" y="170" width="80" height="60" fill="#C8B89A" opacity=".04"/>
+        <rect x="90" y="250" width="80" height="60" fill="#C8B89A" opacity=".06"/>
+        <rect x="190" y="250" width="100" height="60" fill="#C8B89A" opacity=".04"/>
+        <rect x="430" y="250" width="80" height="60" fill="#C8B89A" opacity=".05"/>
+        <rect x="90" y="330" width="80" height="60" fill="#C8B89A" opacity=".04"/>
+        <rect x="310" y="330" width="100" height="60" fill="#C8B89A" opacity=".05"/>
+        <rect x="430" y="330" width="80" height="60" fill="#C8B89A" opacity=".03"/>
+      </svg>
+
+      <!-- Coordenadas badge -->
+      <div class="map-coords-badge">
+        <p>54°47'S · 68°18'W</p>
+      </div>
+
+      <!-- Pin de ubicación con pulse -->
+      <div class="map-pin-wrap">
+        <div class="map-pin-pulse"></div>
+        <div class="map-pin-pulse map-pin-pulse-2"></div>
+        <div class="map-pin-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#D85A30"/>
+            <circle cx="12" cy="9" r="2.8" fill="#F5F0E8"/>
+          </svg>
+        </div>
+        <div class="map-label">
+          <strong>FORJA VN</strong>
+          <span>Río Grande, TDF</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Strip inferior con CTA -->
+    <div class="map-info-strip">
+      <div class="map-info-left">
+        <strong>Río Grande, Tierra del Fuego</strong>
+        <span>Argentina · 54°48'S 68°18'W</span>
+      </div>
+      <a href="https://maps.google.com/?q=Rio+Grande,+Tierra+del+Fuego,+Argentina" target="_blank" rel="noopener" class="map-cta-btn">
+        📍 VER EN GOOGLE MAPS ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACTO ────────────────────────────────── -->
+<section class="contact-section" id="contacto">
+  <div class="contact-left">
+    <div class="section-eyebrow gold">Pedí tu pieza</div>
+    <h2 class="reveal">CONSULTÁ<br>SIN <span>COMPROMISO</span></h2>
+    <p>Respondemos en menos de 24hs. Sin formularios. Un mensaje por WhatsApp o una visita al catálogo — y encontramos juntos el cuchillo perfecto para vos, tu empresa o el regalo que querés dar.</p>
+    <div class="cta-btns" style="margin-top:6px;margin-bottom:20px">
+      <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="btn-catalogo" target="_blank" rel="noopener">▸ VER CATÁLOGO COMPLETO</a>
+      <a href="https://wa.me/5492964524899" class="btn-gold" target="_blank" rel="noopener">COTIZAR POR WHATSAPP</a>
+    </div>
+    <div class="contact-platform-row">
+      <a href="https://www.instagram.com/forja_vn" class="cp-badge cp-ig" target="_blank" rel="noopener"><span class="cp-dot"></span>Instagram</a>
+      <a href="https://www.facebook.com/share/18ijyrUXcC/" class="cp-badge cp-fb" target="_blank" rel="noopener"><span class="cp-dot"></span>Facebook</a>
+      <a href="https://www.youtube.com/@forjavn" class="cp-badge cp-yt" target="_blank" rel="noopener"><span class="cp-dot"></span>YouTube</a>
+      <a href="https://wa.me/5492964524899" class="cp-badge cp-wa" target="_blank" rel="noopener"><span class="cp-dot"></span>WhatsApp</a>
+    </div>
+    <div class="contact-info">
+      <div class="contact-row">
+        <span class="contact-row-label">Taller</span>
+        <span class="contact-row-value">Río Grande, Tierra del Fuego, ARG</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-row-label">Catálogo</span>
+        <span class="contact-row-value"><a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" target="_blank" rel="noopener">Ver catálogo online ↗</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-row-label">WhatsApp</span>
+        <span class="contact-row-value"><a href="https://wa.me/5492964524899" target="_blank">+54 9 2964 524899</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-row-label">Instagram</span>
+        <span class="contact-row-value"><a href="https://www.instagram.com/forja_vn" target="_blank" rel="noopener">@forja_vn</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-row-label">Facebook</span>
+        <span class="contact-row-value"><a href="https://www.facebook.com/share/18ijyrUXcC/" target="_blank" rel="noopener">Forja VN</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-row-label">YouTube</span>
+        <span class="contact-row-value"><a href="https://www.youtube.com/@forjavn" target="_blank" rel="noopener">@forjavn</a></span>
+      </div>
+    </div>
+  </div>
+  <div class="contact-right">
+    <p>"Un cuchillo Forja VN no se elige por impulso — se elige con criterio. Visitá el catálogo, mirá los trabajos, y si querés algo único, hablemos. Siempre respondemos."</p>
+    <div class="social-links">
+      <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" class="social-link" style="color:var(--oro)" target="_blank" rel="noopener">
+        <div class="sl-meta">
+          <span style="width:8px;height:8px;border-radius:50%;background:var(--oro);flex-shrink:0;display:block"></span>
+          CATÁLOGO PREMIUM
+        </div>
+        <span class="slink-arrow">↗</span>
+      </a>
+      <a href="https://wa.me/5492964524899" class="social-link sl-wa" target="_blank" rel="noopener">
+        <div class="sl-meta"><span class="sl-dot"></span>WHATSAPP</div>
+        <span class="slink-arrow">↗</span>
+      </a>
+      <a href="https://www.instagram.com/forja_vn" class="social-link sl-ig" target="_blank" rel="noopener">
+        <div class="sl-meta"><span class="sl-dot"></span>INSTAGRAM</div>
+        <span class="slink-arrow">↗</span>
+      </a>
+      <a href="https://www.facebook.com/share/18ijyrUXcC/" class="social-link sl-fb" target="_blank" rel="noopener">
+        <div class="sl-meta"><span class="sl-dot"></span>FACEBOOK</div>
+        <span class="slink-arrow">↗</span>
+      </a>
+      <a href="https://www.youtube.com/@forjavn" class="social-link sl-yt" target="_blank" rel="noopener">
+        <div class="sl-meta"><span class="sl-dot"></span>YOUTUBE</div>
+        <span class="slink-arrow">↗</span>
+      </a>
+    </div>
+    <div class="coords-block">
+      <small>Coordenadas del taller</small>
+      <p>54°48'S · 68°18'W</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ──────────────────────────────────── -->
+<footer>
+  <div class="footer-left">
+    <p class="footer-copy">© 2025 Forja VN · Cuchillos Artesanales Premium · Río Grande, Tierra del Fuego</p>
+    <div class="footer-social-row">
+      <a href="https://fueg-link-forge.lovable.app/catalogo/forjavn" target="_blank" rel="noopener" style="color:var(--oro);opacity:0.7"><span class="fsd" style="background:var(--oro)"></span>Catálogo</a>
+      <a href="https://www.instagram.com/forja_vn" target="_blank" rel="noopener"><span class="fsd fsd-ig"></span>Instagram</a>
+      <a href="https://www.facebook.com/share/18ijyrUXcC/" target="_blank" rel="noopener"><span class="fsd fsd-fb"></span>Facebook</a>
+      <a href="https://www.youtube.com/@forjavn" target="_blank" rel="noopener"><span class="fsd fsd-yt"></span>YouTube</a>
+    </div>
+  </div>
+  <div class="footer-logo">FORJA VN</div>
+  <div class="footer-right">
+    <p>Forjado en el fin del mundo</p>
+    <p>Cuchillos · Alta Gama · Patagonia</p>
+  </div>
+</footer>
+
+<script>
+// ── MOBILE MENU ─────────────────────────────────
+const mobileMenu = document.getElementById('mobileMenu');
+document.getElementById('navHamburger').addEventListener('click', () => {
+  mobileMenu.classList.add('open');
+  document.body.style.overflow = 'hidden';
+});
+document.getElementById('mobileClose').addEventListener('click', closeMobile);
+function closeMobile(){
+  mobileMenu.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ── SCROLL REVEAL ────────────────────────────────
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => {
+  const siblings = Array.from(el.parentElement.querySelectorAll('.reveal'));
+  const idx = siblings.indexOf(el);
+  el.style.transitionDelay = Math.min(idx * 0.07, 0.35) + 's';
+  observer.observe(el);
+});
+
+// ── SISTEMA DE CARGA DE IMÁGENES ─────────────────
+// Convierte cada .photo-slot + zona en un uploader real.
+// Funciona desde celular Android/iOS y PC.
+// Las fotos se guardan en sessionStorage para no perderse al scrollear.
+
+(function() {
+
+  // ── SVG íconos reutilizables ─────────────────────
+  const SVG_UPLOAD = `<svg class="upload-zone-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+    <polyline points="17 8 12 3 7 8"/>
+    <line x1="12" y1="3" x2="12" y2="15"/>
+  </svg>`;
+  const SVG_SM = `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+    <polyline points="17 8 12 3 7 8"/>
+    <line x1="12" y1="3" x2="12" y2="15"/>
+  </svg>`;
+
+  // ── Construir zona de carga GRANDE ──────────────
+  function buildUploadZone(imgEl, label) {
+    const zone = document.createElement('div');
+    zone.className = 'upload-zone';
+    zone.innerHTML = `
+      <input type="file" accept="image/*" aria-label="Subir foto: ${label}">
+      <div class="upload-zone-inner">
+        ${SVG_UPLOAD}
+        <div class="upload-zone-label">${label}</div>
+        <div class="upload-zone-btn">▸ SUBIR FOTO</div>
+      </div>`;
+    return zone;
+  }
+
+  // ── Construir zona de carga PEQUEÑA (previews) ──
+  function buildUploadZoneSm(label) {
+    const zone = document.createElement('div');
+    zone.className = 'upload-zone-sm';
+    zone.innerHTML = `
+      <input type="file" accept="image/*" aria-label="Subir: ${label}">
+      <div class="upload-zone-sm-inner">
+        ${SVG_SM}
+        <span>${label}<br>Subir</span>
+      </div>`;
+    return zone;
+  }
+
+  // ── Leer imagen y mostrarla ──────────────────────
+  function loadImage(file, imgEl, zone, storageKey) {
+    if (!file || !file.type.startsWith('image/')) return;
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      const dataURL = e.target.result;
+      imgEl.src = dataURL;
+      imgEl.style.display = 'block';
+      zone.classList.add('has-photo'); // oculta la zona
+      // Guardar en sessionStorage para persistir durante la sesión
+      if (storageKey) {
+        try { sessionStorage.setItem('fvn_img_' + storageKey, dataURL); } catch(err) {}
+      }
+    };
+    reader.readAsDataURL(file);
+  }
+
+  // ── Restaurar fotos guardadas ────────────────────
+  function restoreImages() {
+    document.querySelectorAll('.photo-slot[data-key]').forEach(img => {
+      const key = img.dataset.key;
+      try {
+        const saved = sessionStorage.getItem('fvn_img_' + key);
+        if (saved) {
+          img.src = saved;
+          img.style.display = 'block';
+          const zone = img.parentElement.querySelector('.upload-zone, .upload-zone-sm');
+          if (zone) zone.classList.add('has-photo');
+        }
+      } catch(err) {}
+    });
+  }
+
+  // ── Inicializar slots GRANDES ────────────────────
+  // (about, knife cards, featured, portfolio, yt-visual)
+  function initLargeSlots() {
+    const configs = [
+      { parentSel: '.about-visual',        key: 'tdf',        label: 'FOTO · TDF / USHUAIA'    },
+      { parentSel: '.knife-featured-img',  key: 'insignia',   label: 'PIEZA INSIGNIA'           },
+    ];
+
+    // Knife cards — por índice
+    document.querySelectorAll('.knife-card-img').forEach((el, i) => {
+      const names = ['PATAGÓNICO I', 'AUSTRAL II', 'FUEGUINO III'];
+      const keys  = ['patagonico',   'austral',    'fueguino'];
+      const img = el.querySelector('.photo-slot');
+      if (!img) return;
+      const key = keys[i] || ('knife_' + i);
+      img.dataset.key = key;
+      const zone = buildUploadZone(img, names[i] || ('CUCHILLO ' + (i+1)));
+      el.appendChild(zone);
+      zone.querySelector('input').addEventListener('change', function() {
+        loadImage(this.files[0], img, zone, key);
+      });
+    });
+
+    // Portfolio items — por índice
+    document.querySelectorAll('.portfolio-item').forEach((el, i) => {
+      const labels = ['PATAGÓNICO I','FUEGUINO III','AUSTRAL II','EDICIÓN LIMITADA'];
+      const keys   = ['port1','port2','port3','port4'];
+      const img = el.querySelector('.photo-slot');
+      if (!img) return;
+      const key = keys[i] || ('port_' + i);
+      img.dataset.key = key;
+      const zone = buildUploadZone(img, labels[i] || ('PORTAFOLIO ' + (i+1)));
+      // Insertar ANTES del overlay para que el overlay quede encima
+      const overlay = el.querySelector('.portfolio-overlay');
+      el.insertBefore(zone, overlay);
+      zone.querySelector('input').addEventListener('change', function() {
+        loadImage(this.files[0], img, zone, key);
+      });
+    });
+
+    // About-visual y knife-featured
+    configs.forEach(cfg => {
+      const parent = document.querySelector(cfg.parentSel);
+      if (!parent) return;
+      const img = parent.querySelector('.photo-slot');
+      if (!img) return;
+      img.dataset.key = cfg.key;
+      const zone = buildUploadZone(img, cfg.label);
+      parent.appendChild(zone);
+      zone.querySelector('input').addEventListener('change', function() {
+        loadImage(this.files[0], img, zone, cfg.key);
+      });
+    });
+
+    // YouTube visual — contenedor es un <a>, necesita tratamiento especial
+    const ytVisual = document.querySelector('.yt-visual');
+    if (ytVisual) {
+      const img = ytVisual.querySelector('.photo-slot');
+      if (img) {
+        img.dataset.key = 'yt_thumb';
+        const zone = buildUploadZone(img, 'THUMBNAIL YOUTUBE');
+        // Insertar antes del play overlay
+        const playOverlay = ytVisual.querySelector('.yt-play-overlay');
+        ytVisual.insertBefore(zone, playOverlay);
+        // El <a> padre redirige al click: detener propagación del input
+        zone.querySelector('input').addEventListener('click', e => e.stopPropagation());
+        zone.querySelector('input').addEventListener('change', function() {
+          loadImage(this.files[0], img, zone, 'yt_thumb');
+        });
+        // Click en la zona NO debe navegar al canal cuando no hay foto
+        zone.addEventListener('click', e => {
+          if (!ytVisual.querySelector('.has-photo')) e.preventDefault();
+        });
+      }
+    }
+  }
+
+  // ── Inicializar slots PEQUEÑOS (previews redes) ──
+  function initSmallSlots() {
+    const platforms = ['ig', 'fb', 'yt'];
+    const names     = ['Instagram', 'Facebook', 'YouTube'];
+
+    document.querySelectorAll('.sc-preview').forEach((preview, pIdx) => {
+      const platform = platforms[pIdx] || ('red_' + pIdx);
+      const name     = names[pIdx]     || 'Red';
+      preview.querySelectorAll('.sc-preview-item').forEach((item, iIdx) => {
+        // Eliminar los photo-slot-square viejos (solo labels)
+        item.querySelectorAll('.photo-slot-square').forEach(el => el.remove());
+        const img = item.querySelector('.photo-slot');
+        if (!img) return;
+        const key = `${platform}_${iIdx + 1}`;
+        img.dataset.key = key;
+        // Eliminar inline styles conflictivos del HTML anterior
+        img.removeAttribute('style');
+        img.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none';
+        const zone = buildUploadZoneSm(`${name} ${iIdx + 1}`);
+        item.appendChild(zone);
+        zone.querySelector('input').addEventListener('change', function() {
+          loadImage(this.files[0], img, zone, key);
+        });
+      });
+    });
+  }
+
+  // ── Limpiar labels viejos (photo-slot-label / photo-slot-yt) ─
+  function cleanOldLabels() {
+    document.querySelectorAll('.photo-slot-label, .photo-slot-yt').forEach(el => el.remove());
+    // Ocultar imgs vacíos hasta que tengan src real
+    document.querySelectorAll('.photo-slot').forEach(img => {
+      if (!img.getAttribute('src') || img.getAttribute('src').trim() === '') {
+        img.style.display = 'none';
+      }
+    });
+  }
+
+  // ── INIT ─────────────────────────────────────────
+  document.addEventListener('DOMContentLoaded', function() {
+    cleanOldLabels();
+    initLargeSlots();
+    initSmallSlots();
+    restoreImages();
+  });
+
+})();
+</script>
+</body>
+</html>
